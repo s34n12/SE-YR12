@@ -11,10 +11,9 @@ const db = new sqlite3.Database('datasource.db', (err) => {  // Connects server 
     console.log('connected') }}); // States status whether connection to database was successful or not
 
 app.get("/api/music", (req, res) => { 
-  db.all("SELECT * FROM music", [], (err, rows) => {  // Gets all songs from the database
+  db.all("SELECT * FROM music", [], (err, rows) => {  // Gets all songs from the database 
   if (err) { 
-    res.status(500).json(err); 
-    return; } 
+    res.status(500).json(err); return; } 
     res.json({ 
       music: rows 
     }); 

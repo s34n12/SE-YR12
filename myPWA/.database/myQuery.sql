@@ -1,0 +1,41 @@
+--CREATE TABLE music(ID INTEGER NOT NULL PRIMARY KEY, title TEXT NOT NULL, artist TEXT NOT NULL, album TEXT NOT NULL, image TEXT NOT NULL, genre TEXT NOT NULL);
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (0,'Billie Jean', 'Michael Jackson', 'Thriller',   '/images/thriller.png', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (1, 'Cant Stop ', 'Red Hot Chilli Peppers', 'By The Way',   '/images/rhcp.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (2, 'Bohemian Rhapsody', 'Queen', 'A Night At The Opera',   '/images/opera.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (3, 'Breathe', 'Pink Floyd', 'The Dark Side Of The Moon',   '/images/moon.jpg', 'Rock');
+
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (4, 'Smells Like Teen Spirit', 'Nirvana', 'Nevermind',   '/images/nevermind.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (5, 'Blinding Lights', 'The Weeknd', 'After Hours',   '/images/weeknd.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (6, 'Even Flow', 'Pearl Jam', 'Ten',   '/images/ten.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (7, 'Bold As Love', 'Jimi Hendrix', 'Axis: Bold As Love',   '/images/jimi.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (8, 'Watermelon Sugar', 'Harry Styles', 'Fine Line',   '/images/harry.jpg', 'Pop',);
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (9, 'Shape of You', 'Ed Sheeran', 'Divide',   '/images/divide.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (10, 'Highway To Hell', 'AC/DC', 'Highway To Hell',   '/images/acdc.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (11, 'California Love', '2Pac', 'All Eyez on Me',   '/images/pac.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (12, 'In Da Club', '50 Cent', 'Get Rich Or Die Tryin',   '/images/cent.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (13, 'Alright', 'Kendrick Lamar', 'To Pimp A Butterfly',   '/images/tpab.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (14, 'Without Me', 'Eminem', 'The Eminem Show',   '/images/mm.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (15, 'SUGAR', 'BROCKHAMPTON', 'GINGER',   '/images/GINGER.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (16, 'If I Aint Got You', 'Alicia Keys', 'The Diary Of Alicia Keys',   '/images/keys.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (17, 'Die With A Smile', 'Lady Gaga, Bruno Mars', 'Die With A Smile',   '/images/die.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (18, 'Thats What I Like', 'Bruno Mars', '24K Magic',   '/images/24.jpg', 'Pop');
+
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (19, 'Here Comes The Sun', 'The Beatles', 'Abbey Road',   '/images/abbey.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (20, 'BIRDS OF A FEATHER', 'Billie Eilish', ' HIT ME HARD AND SOFT',   '/images/billie.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (21, 'Gravity', 'John Mayer', 'Continuum',   '/images/continuum.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (22, 'Around The World', 'Red Hot Chilli Peppers', 'Californication',   '/images/cali.jpg', 'Rock');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (23, 'So Into You', 'Tamia', 'Tamia',   '/images/tamia.jpg', 'R&B', );
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (24, 'Youre the One', 'SWV', 'New Beginning',   '/images/swv.jpg', 'R&B', );
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (25, 'No Scrubs', 'TLC', 'Fanmail',   '/images/tlc.jpg', 'R&B', );
+
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (26, 'Sir Duke', 'Stevie Wonder', 'Songs in the Key of Life',   '/images/wonder.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (27, 'ARE WE STILL FRIENDS?', 'Tyler, The Creator', 'IGOR',   '/images/igor.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (28, 'Pink + White', 'Frank Ocean', 'Blonde',   '/images/blonde.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (29, 'Passionfruit', 'Drake', 'More Life',   '/images/passion.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (30, 'No Role Modelz', 'J.Cole', '2014 Forest Hills Drive',   '/images/2014.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (31, 'Through The Wire', 'Kanye West', 'The College Dropout',   '/images/west.jpg', 'Hip Hop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (32, 'ANGOSTURA', 'keshi', 'GABRIEL',   '/images/keshi.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (33, 'Peaches', 'Justin Bieber', 'Justice',  '/images/justin.jpg', 'R&B');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (34, 'good 4 u', 'Olivia Rodrigo', 'SOUR',   '/images/sour.jpg', 'Pop');
+INSERT INTO music (ID, title, artist, album, image, genre) VALUES (35, 'In The End', 'Linkin Park', 'Hybird Theory',   '/images/park.jpg', 'Rock');
+--SELECT * FROM music;
